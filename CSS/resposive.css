@@ -1,0 +1,307 @@
+/* // Extra small devices (portrait phones, less than 576px) */
+@media (max-width: 575.98px) {
+    .fontthem {
+        font-size: 36px !important;}
+        fontthem1 {
+            font-size: 18px}
+     .butten12 { 
+      font-size: 10px !important;
+      padding: 3px 7px !important;
+      margin-right: 1px !important;
+      font-size: 8px !important;
+     }
+     .butten11 { 
+      font-size: 10px !important;
+      padding:3px 7px !important;
+      margin-right: 1px !important;
+      font-size: 8px !important;
+      }
+     .carousel-caption {
+      bottom: 16px !important;
+     }
+     .fontthem{
+      font-size: 25px !important;
+     }
+     .fontthem1{
+      font-size: 15px !important;
+     }
+     .bigfont{
+      font-size: 25px !important;
+     }
+     .logocard {
+      font-size: 58px !important;
+    }
+    .font23 {
+      font-size: 26px !important;
+    
+    }
+    .hellow {
+      font-size: 24px !important;
+    }
+    .fothead1 {
+      font-size: 0px !important;
+      margin-bottom: 0px !important;
+    }
+    .fothead {
+      font-weight: bold !important;
+      font-size: 10px !important;
+    }
+    .vid1 {
+      width: 30px !important;
+      height: 26px !important;
+      padding-top: 1px !important;
+    }
+    .logofont {
+      margin-bottom: 20px !important;
+    }
+    .btn{
+      padding: 7px 7px !important;
+      font-size: 15px !important;
+     }
+     .filter-button{
+       margin-bottom: 15px !important;
+     }
+     .team{
+      display: none;
+     }
+     .will1 {
+      font-size: 22px !important;
+  }
+  .tilo{
+    font-size: 21px !important;
+  }
+  .dell1{
+    display: none !important;
+  }
+  .hat{
+    width: 140px !important;
+    height: 140px !important;
+  }
+  .till{
+    padding: 7px 7px !important;
+  }
+  .calli{
+    padding: 80px 0px !important;
+  }
+  .will21{
+    font-size: 25px !important;
+  }
+  .ytube{
+    width: 50px !important;
+    height: 50px !important;
+    font-size: 26px !important;
+  }
+  .textct{
+    font-size: 27px !important;
+  }
+  .madi{
+    height: 80% !important;
+  }
+  .fixfont{
+    font-size: 26px !important;
+  }
+  .witmi {
+    font-size: 32px !important;
+  }
+  .butten31{
+    font-size: 18px !important;
+  }
+  .slick-slide img{
+   width:  70% !important; 
+   }
+.snd{
+  font-size: 22px !important;
+}
+
+}
+
+/* // Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) and (max-width: 767.98px){
+  butten11 {
+    margin-right: 1px !important;
+    font-size: 8px !important;
+  }
+  
+}
+
+
+/* // Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) and (max-width: 991.98px) 
+{
+
+    .flip-card {
+        height: 320px !important;
+      }
+      .butten11{
+        margin-bottom: 10px;
+      }
+      .carousel-caption{
+        bottom: -10px !important;
+      }
+      .fothead1{
+        font-size: 15px !important;
+      }
+      .fothead{
+        font-size: 26px !important;
+      }
+      .carousel-caption {
+        padding-right: 34%;
+        bottom: 0px;
+      }
+       .fontthem {
+          font-size: 36px !important;
+        }
+        .fontthem1 {
+          font-size: 24px !important;
+        }
+        .font23 {
+          font-size: 40px !important;
+        }  
+        .butten12 { 
+          font-size: 10px !important;
+          padding: 3px 7px !important;
+          margin-right: 1px !important;
+          font-size: 15px !important;
+         }
+         .butten11 { 
+          font-size: 10px !important;
+          padding:3px 7px !important;
+          margin-right: 1px !important;
+          font-size: 15px !important;
+          }
+          .btn{
+            padding: 5px 2px !important;
+          }
+          .txt4 {
+            font-size: 18px;
+            padding: 0px 24px !important;
+          }
+          .txt4 {
+            font-size: 12px !important;
+          }
+          .txt3{
+            font-size: 22px !important;
+          }
+          .txt2{
+            font-size: 19px !important;
+          }
+          .fontthem{
+            font-size: 35px !important;
+          }
+          .hat{
+            width: 100% !important;
+            height: 100% !important;
+          }
+          .bigfont{
+            font-size: 24px !important;
+          }
+          .hellow{
+            font-size: 24px !important;
+          }
+          .box21{
+            margin-bottom: 10px !important;
+            padding-bottom: 10px !important;
+          }
+          .will1{
+            font-size: 28px !important;
+          }
+          .form11{
+            padding: 15px 10px 10px 10px !important;
+          }
+          .todi{
+            margin-bottom: 5px !important;
+          }
+          .title1{
+            font-size: 14px !important;
+          }
+          .moto{
+            margin-bottom: 23px !important;
+            margin-left: 9px !important;
+            font-size: 15px !important;
+          }
+          .kdo{
+            padding-bottom: 5px !important;
+          }
+          .till{
+            padding: 5px 10px !important;
+          }
+          .team{
+            display: none;
+           }
+          .tilo{
+            font-size: 24px !important;
+          }
+          .accordion {
+            overflow-anchor: none;
+            margin-top: 10px ;
+        }
+        .calli{
+          padding: 180px 0px !important;
+        }
+        .slick-slider {
+          padding: 20px !important;
+        }
+        .textct{
+          font-size: 34px !important;
+        }
+      }
+
+/* // Large devices (desktops, 992px and up) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+
+    .fothead {
+        font-size: 30px !important;
+    }
+    .bigfont {
+        font-size: 22px !important;
+    }
+    .font21 {
+        font-size: 32px !important;
+    }
+    .fot12{font-size: 20px !important;
+    }
+    .hellow{font-size: 25px !important;
+    }
+    .font23 {
+      font-size: 35px !important;
+    }
+    .below {
+      padding-bottom: 0px !important;
+    }
+    .fontthem{
+      font-size: 42px !important;
+    }
+    .btn{
+      padding: 5px 2px !important;
+    }
+    .bigfont {
+      font-size: 24px !important;
+    }
+    .snd{
+      font-size:24px !important ;
+    }
+    .doti1 {
+      margin: 3px 0px !important;
+    }
+    .textct {
+      font-size: 29px !important;
+    }
+    .textct11 {
+      font-size: 40px !important;
+    }
+    .will1{
+      font-size: 25px !important;
+    }
+    .tilo{
+      font-size: 30px !important;
+    }
+    .todi{
+      margin-bottom: 0px !important;
+    }
+}
+
+
+/* // Extra large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+
+}
